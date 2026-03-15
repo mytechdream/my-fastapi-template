@@ -1,0 +1,10 @@
+app:
+  name: fastapi-template
+  debug: true
+
+database:
+  url: mysql+pymysql://root:123456@localhost:3306/demo
+
+jwt:
+  secret: test123
+  expire: 3600
