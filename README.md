@@ -4,11 +4,13 @@ A template for FastAPI.
 
 The FastAPI template provides a clean and structured architecture following the MVC pattern.
 
+```
+
 fastapi-template/
 ├── app/
 │ ├── api/
-│ │ ├── v1/  
-│ │ │ └── user_controller.py  
+│ │ ├── v1/
+│ │ │ └── user_controller.py
 │ │ └── router.py
 │ ├── common/
 │ │ ├── exception.py
@@ -21,11 +23,11 @@ fastapi-template/
 │ │ └── security.py
 │ ├── models/
 │ │ └── user_model.py
-│ ├── repository/  
+│ ├── repository/
 │ │ └── user_repository.py
-│ ├── schemas/  
+│ ├── schemas/
 │ │ └── user_schema.py
-│ ├── service/  
+│ ├── service/
 │ │ └── user_service.py
 │ ├── utils/
 │ │ └── jwt_util.py
@@ -35,3 +37,5 @@ fastapi-template/
 │ └── prod.yaml
 ├── README.md
 └── run.py
+
+```
